@@ -1,0 +1,6 @@
+id=cb-c6s-stu-gsi-fix
+name=CB-C6s-STU GSI Fix
+version=v1.0
+versionCode=1
+author=Mr. L. PurpleHang
+description=Fixes brightness and Bluetooth A2DP offload, and installs the patched sensors HAL for CB C6S STU GSI.

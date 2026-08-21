@@ -1,0 +1,3 @@
+# Applied by Magisk via resetprop at boot.
+persist.sys.qcom-brightness=1023
+persist.bluetooth.a2dp_offload.disabled=true
