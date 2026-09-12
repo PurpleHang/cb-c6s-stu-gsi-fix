@@ -39,3 +39,7 @@ The patched sensors HAL is shipped under `system/vendor/lib64/hw/`, which Magisk
 
 - The two properties are set early by Magisk from `system.prop` and also applied after boot by `service.sh` using `resetprop`.
 - The sensors library is installed as a Magisk module file replacement, so the original `/vendor/lib64/hw/sensors.ud710.so` is not modified.
+
+## License
+
+Copyright (c) 2026 Evarentha. See [LICENSE](LICENSE).
