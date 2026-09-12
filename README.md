@@ -42,4 +42,4 @@ The patched sensors HAL is shipped under `system/vendor/lib64/hw/`, which Magisk
 
 ## License
 
-Copyright (c) 2026 Evarentha. See [LICENSE](LICENSE).
+MIT, Copyright (C) 2026 Evarentha. See [LICENSE](LICENSE).
